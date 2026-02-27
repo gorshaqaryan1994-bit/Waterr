@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
     <title>АкваЛайт 19л — доставка воды</title>
-    <!-- Yandex Maps API (подключается асинхронно) -->
+    <!-- Yandex Maps API здесь -->
     <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш_ключ_если_нужен&lang=ru_RU" type="text/javascript" defer></script>
     <style>
         * {
@@ -20,14 +20,14 @@
             line-height: 1.5;
         }
 
-        /* светлая цветовая гамма, акценты — бирюзово-зеленый */
+        /* светлые цвета */
         .container {
             max-width: 1280px;
             margin: 0 auto;
             padding: 0 24px;
         }
 
-        /* шапка */
+        /*это  шапка */
         .header {
             background: #ffffff;
             box-shadow: 0 4px 20px rgba(0, 40, 30, 0.03);
@@ -85,7 +85,7 @@
             transition: all 0.2s;
         }
 
-        /* красивый телефонный аппарат */
+        /* телефонный аппарат */
         .phone-icon {
             background: #e9f3f1;
             border-radius: 40px;
@@ -120,7 +120,7 @@
             transform: scale(1.02);
         }
 
-        /* основной блок с оффером и лид-формой */
+        /*  блок с оффером и лид формой */
         .hero {
             padding: 40px 0 50px;
         }
@@ -254,7 +254,7 @@
             color: #5b7c77;
         }
 
-        /* лид-форма */
+        /* лид форма здесь */
         .lead-form {
             background: white;
             border-radius: 40px;
@@ -315,7 +315,7 @@
             transform: translateY(-2px);
         }
 
-        /* тряска номера (эффект как на примере viplabels) */
+        /* здесь эффект тряски номера  */
         .shake-phone {
             display: inline-block;
             animation: phoneShake 0.4s ease-in-out 2;
@@ -368,7 +368,7 @@
             margin-bottom: 12px;
         }
 
-        /* как сделать заказ (4 шага) */
+        /* как сделать заказ */
         .steps {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
@@ -425,7 +425,7 @@
             color: #42635e;
         }
 
-        /* карта + контакты (футер) */
+        /* карта и контакты (footer) */
         .footer-map {
             background: #ecf7f4;
             border-radius: 60px 60px 0 0;
@@ -470,7 +470,7 @@
             color: #57817a;
         }
 
-        /* адаптив */
+        /* адаптиви для девайсов  */
         @media (max-width: 1000px) {
             .hero-grid { grid-template-columns: 1fr; }
             .gallery { grid-template-columns: repeat(2, 1fr); }
@@ -496,7 +496,7 @@
 </head>
 <body>
 
-<!-- 1. ШАПКА -->
+<!-- 1. ШАПКА w html  -->
 <header class="header">
     <div class="container header-row">
         <div class="logo">
@@ -518,7 +518,7 @@
     <!-- 2. ОСНОВНАЯ СЕКЦИЯ с оффером и формой -->
     <section class="hero">
         <div class="container hero-grid">
-            <!-- Левый блок: карусель бутылей + счётчик -->
+            <!-- Левый блок' бутылей + счётчик  -->
             <div class="product-card">
                 <div class="carousel-title">
                     <h2>Вода 19л</h2>
@@ -542,7 +542,7 @@
                 <div style="margin-top:20px; font-size:16px; color:#50867d;"> ▼ артезианская, премиум</div>
             </div>
 
-            <!-- Правая лид-форма -->
+            <!-- Правая лид форма -->
             <div class="lead-form">
                 <h3>Доставка за 2 часа</h3>
                 <p>🚰 свежая вода 19л с родниковым составом</p>
@@ -560,7 +560,7 @@
         </div>
     </section>
 
-    <!-- 3. БЛОК СЕРТИФИКАТОВ -->
+    <!-- 3. сертификаты -->
     <div class="container">
         <div class="section-title">✔️ Сертификаты качества</div>
         <div class="gallery">
@@ -571,7 +571,7 @@
         </div>
     </div>
 
-    <!-- 4. КАК СДЕЛАТЬ ЗАКАЗ -->
+    <!-- 4. сделать  заказ -->
     <div class="container">
         <div class="section-title">🚚 Как сделать заказ</div>
         <div class="steps">
@@ -593,10 +593,10 @@
         </div>
     </div>
 
-    <!-- 6. ФУТЕР: КАРТА И КОНТАКТЫ -->
+    <!-- 6. footer' КАРТА И КОНТАКТЫ -->
     <footer class="footer-map">
         <div class="container map-contacts">
-            <div id="yandex-map"><!-- Yandex карта будет инициализирована --></div>
+            <div id="yandex-map"></div>
             <div class="contact-info">
                 <div class="contact-item"><span style="font-size:30px;">📍</span> Москва, ул. Водная 19, офис 5</div>
                 <div class="contact-item"><span style="font-size:30px;">📞</span> +7 (495) 150-19-19</div>
@@ -613,7 +613,7 @@
 
 <script>
     (function() {
-        // Эффект "тряски" номера телефона при наведении (или при клике — для мобильных)
+        // тряска телефона 
         const phoneWrap = document.getElementById('shakeTrigger');
         function shakePhone() {
             phoneWrap.classList.add('shake-phone');
@@ -621,7 +621,7 @@
                 phoneWrap.classList.remove('shake-phone');
             }, 500);
         }
-        // триггер при наведении (как в примере viplabels — лёгкое движение)
+        // триггер при наведении, лёгкое движение
         phoneWrap.addEventListener('mouseenter', shakePhone);
         // для мобильных добавим клик
         phoneWrap.addEventListener('click', shakePhone);
@@ -638,7 +638,7 @@
             if (index >= bottleTypes.length) index = 0;
             currentBottle = index;
             bottleEl.textContent = bottleTypes[currentBottle];
-            // легкий эффект встряски для бутыли
+            // легкий эффект встряски для бутыли:)
             bottleEl.style.transform = 'rotate(4deg) scale(1.02)';
             setTimeout(() => bottleEl.style.transform = 'rotate(2deg) scale(1)', 100);
         }
@@ -651,7 +651,7 @@
         const priceDisplay = document.getElementById('priceDisplay');
         const decr = document.getElementById('decrQty');
         const incr = document.getElementById('incrQty');
-        let qty = 2; // начальное 2
+        let qty = 2;
         const PRICE_PER_BOTTLE = 380;
 
         function updatePrice() {
